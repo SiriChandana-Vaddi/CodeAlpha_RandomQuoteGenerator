@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcard Quiz App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">CodeAlpha · App Development</p>
+    <h1 class="title">Flashcard Quiz</h1>
+
+    <div class="progress" id="progress">Card 1 of 1</div>
+
+    <section class="scene">
+      <div class="card" id="flipCard">
+        <div class="card-face card-front">
+          <p class="label">Question</p>
+          <p class="face-text" id="questionText">Add your first flashcard to begin</p>
+          <button class="btn primary" id="showAnswerBtn">Show Answer</button>
+        </div>
+        <div class="card-face card-back">
+          <p class="label">Answer</p>
+          <p class="face-text" id="answerText"></p>
+          <button class="btn primary" id="hideAnswerBtn">Show Question</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="nav-row">
+      <button class="btn ghost" id="prevBtn">← Previous</button>
+      <button class="btn ghost" id="nextBtn">Next →</button>
+    </div>
+
+    <div class="card-controls">
+      <button class="btn subtle" id="editBtn">Edit This Card</button>
+      <button class="btn subtle danger" id="deleteBtn">Delete This Card</button>
+    </div>
+
+    <hr class="divider">
+
+    <section class="form-section">
+      <h2 class="form-title" id="formTitle">Add a New Flashcard</h2>
+      <form id="cardForm">
+        <label class="field">
+          <span>Question</span>
+          <textarea id="questionInput" rows="2" placeholder="e.g. What is a closure in JavaScript?" required></textarea>
+        </label>
+        <label class="field">
+          <span>Answer</span>
+          <textarea id="answerInput" rows="2" placeholder="e.g. A function bundled with its surrounding scope." required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary" id="saveBtn">Add Flashcard</button>
+          <button type="button" class="btn ghost" id="cancelEditBtn" hidden>Cancel</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
